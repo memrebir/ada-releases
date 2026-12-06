@@ -4,6 +4,19 @@
         <title>Ada</title>
         <item>
             <title>1.3</title>
+            <pubDate>Sun, 06 Dec 2026 14:42:26 +0300</pubDate>
+            <sparkle:version>2612061441</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada-1.3-2612061441.dmg" length="3512303" type="application/octet-stream" sparkle:edSignature="RwytN8oIbtYVwL02XVB/2ndWMX2B2AgnfOjDTuYOawDvUfTBP74yvDGak9l95nWPO1e0oWCwP73pD3OALkfGCg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada2612061441-2612022013.delta" sparkle:deltaFrom="2612022013" length="226414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1mKRseWkoSYiyu2qIGPUw0t7kLRISu/FYrzIwIGUGQ5n7lJn7G+50dXhuueg+5wjLlX8+9+YEc8k3gjaszUVAw=="/>
+                <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada2612061441-2612021920.delta" sparkle:deltaFrom="2612021920" length="586570" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="L5A5yM6FJv7EvOsbtee06liHeGzeX5/W/RMr2RLqAxhQ3nPV9FhjER5Nq0TCaMvO2WdRM64g9vG96RhMmcvpDg=="/>
+                <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada2612061441-2612021913.delta" sparkle:deltaFrom="2612021913" length="823958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="j5C/30p2p+MVLGB+Iap2shD2MtZLkxPTnwBq0TDUiu7r+UIkAkuKu6bDNIbrdzz35v4T6ZydLoXbdOCygohjAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.3</title>
             <pubDate>Wed, 02 Dec 2026 20:14:01 +0300</pubDate>
             <sparkle:version>2612022013</sparkle:version>
             <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
@@ -24,14 +37,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada2612021920-2612021913.delta" sparkle:deltaFrom="2612021913" length="450678" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="E/QJlDul0xyM6W6v8Bgy+9wJNXyWvWpB4n2ZF+0AUTgIyBKjFaU8gLdfiVEXybc/bqc9lhKGxolQcwPEJ9yCBw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.2</title>
-            <pubDate>Wed, 02 Dec 2026 19:13:37 +0300</pubDate>
-            <sparkle:version>2612021913</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/releases/Ada-1.2-2612021913.dmg" length="3279051" type="application/octet-stream" sparkle:edSignature="6HxXziNPJJBXv/vcU/MZP3DUAsF1cgcWCMXbbqTorLxi4nCggif9StjlyJBzahcuq3gYb8asgrQCYKmNreueBQ=="/>
         </item>
     </channel>
 </rss>
