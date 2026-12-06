@@ -3,6 +3,21 @@
     <channel>
         <title>Kokpit</title>
         <item>
+            <title>1.0.2</title>
+            <pubDate>Sun, 06 Dec 2026 19:21:19 +0300</pubDate>
+            <sparkle:version>2612061921</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h3>Kokpit 1.0.2</h3><p>Kokpit 1.0.2</p>
+]]></description>
+            <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/kokpit/Kokpit-1.0.2.dmg" length="3526920" type="application/octet-stream" sparkle:edSignature="0FIloVtlq9rnoEatjPhnjGI4xB/WyIoOq5XKGv72ZuJ7wpxMBxceTzIjpNkh0tTAfEqssAiFfmYPqBu/gsD7Dg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/kokpit/Kokpit2612061921-5.delta" sparkle:deltaFrom="5" length="5326" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cMMe1pqXL8JOU/tcBw5oGy5EcSKEG0bdWvaPGwyxq8m7hVL2pvqZAJKCpccHgelB+lri6oNMLLAKu80N77lYBw=="/>
+                <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/kokpit/Kokpit2612061921-3.delta" sparkle:deltaFrom="3" length="444638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mYm9ELBWUPW4B+7fJLQoz5yXqQVLHpGi+TV6ofHz5prWdV+KT86eXJQGGDFPcPTQTIYwtrEeTOT9K256YVZtBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.0.1</title>
             <pubDate>Sun, 06 Dec 2026 19:17:12 +0300</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -29,17 +44,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/kokpit/Kokpit4-3.delta" sparkle:deltaFrom="3" length="105298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="MagJNHk6fQd9DhVBrr87KiP7NV5g7KqBHnvDqEo9W5pv4A54wz0eIkJajozS0RwAUxFZoY5IRGKp7NhqIhEDAw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.0</title>
-            <pubDate>Sun, 06 Dec 2026 16:37:55 +0300</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h3>Kokpit 1.0</h3><p>Kokpit 1.0</p>
-]]></description>
-            <enclosure url="https://raw.githubusercontent.com/memrebir/ada-releases/main/kokpit/Kokpit-1.0.dmg" length="3314314" type="application/octet-stream" sparkle:edSignature="lqMvkE+GnjripuDKEeJ4xLaiMz5rZbJrF8QYT16KxCUjaZDJgZ7X330d4RjB5QFjjWdcLgErcAt3wDmO7dl4AA=="/>
         </item>
     </channel>
 </rss>
